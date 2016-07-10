@@ -3,5 +3,5 @@
 Please refer to the https://github.com/qzip/atm/wiki[project Overview], the project is in bootstrapping stage. The following milestones are planned for this phase.
 
 .Bootstrap 
-* M0: Create a Java DB backend for https://github.com/dhiru1007[Dhiru's] https://github.com/dhiru1007/atm[ATM] 
+* M0: Create a https://github.com/apache/derby[Java DB] backend for https://github.com/dhiru1007[Dhiru's] https://github.com/dhiru1007/atm[ATM] 
 * M1: Plugin https://github.com/innomon[Innomon's] https://github.com/innomon/iso8583[ISO8583 Parser] into the https://github.com/innomon/upay[UPAY]   
