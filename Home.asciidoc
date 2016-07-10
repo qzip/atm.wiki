@@ -1,2 +1,24 @@
 = Qzip ISO8583 Protocol based NPCI IMPS PPI Wallet Integration 
 
+This project intends to provide an Open Source implementation of https://rbi.org.in/scripts/NotificationUser.aspx?Id=8993&Mode=0[RBI PPI Wallet] integration with http://www.npci.org.in/[NPCI] http://www.npci.org.in/imps.aspx[IMPS] backend. 
+
+The UPI (Unified Payment Interface) itself is based on XML over Https, however, the XML is transformed into two ISO8583/87 Payment Messages, that is 0200 and 0201, and passed over to NPCI Backbone. The PPI Wallet Licensees connect to NPCI IMPS Switching Backbone directly, via ISO8583/87 protocol.  
+ 
+Though ISO8583/87 is dated protocol, but it still powers a robust Financial Transaction Switching Network of ATM and thus NPCI adopted this specification for NPCI infrastructure.   
+
+
+
+== Resources
+
+=== Open Source
+
+=== Regulatory
+.RBI
+https://rbi.org.in/scripts/NotificationUser.aspx?Id=8993&Mode=0[Master Circular – Policy Guidelines on Issuance and Operation of Pre-paid Payment Instruments in India]  
+
+https://rbi.org.in/SCRIPTs/PublicationsView.aspx?id=12043[Certificates of Authorisation issued by the Reserve Bank of India under the Payment and Settlement Systems Act, 2007 for Setting up and Operating Payment System in India, 01 Jul 2016]
+
+.NPCI
+http://www.npci.org.in/documents/UPI_Product_Doc_Internet.pdf[UPI Specification v1.0]
+
+http://www.npci.org.in/imps.aspx[IMPS specification]
