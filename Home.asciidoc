@@ -30,5 +30,7 @@ http://www.npci.org.in/documents/UPI_Product_Doc_Internet.pdf[UPI Specification 
 
 http://www.npci.org.in/imps.aspx[IMPS specification]
 
+http://mpf.org.in/pdf/MPFI_Interop_Std_V1.A.pdf[MPFI ISO8583 IMPS Message Mapping]
+
 .ISO
 https://en.wikipedia.org/wiki/ISO_8583[ISO8583/87]
