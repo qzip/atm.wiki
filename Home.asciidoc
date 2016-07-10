@@ -2,7 +2,7 @@
 
 This project intends to provide an Open Source implementation of https://rbi.org.in/scripts/NotificationUser.aspx?Id=8993&Mode=0[RBI PPI Wallet] integration with http://www.npci.org.in/[NPCI] http://www.npci.org.in/imps.aspx[IMPS] backend. 
 
-The UPI (Unified Payment Interface) itself is based on XML over Https, however, the XML is transformed into two ISO8583/87 Payment Messages, that is 0200 and 0201, and passed over to NPCI Backbone. The PPI Wallet Licensees connect to NPCI IMPS Switching Backbone directly, via ISO8583/87 protocol.  
+The UPI (Unified Payment Interface) itself is based on XML over Https, however, the XML is transformed into two https://en.wikipedia.org/wiki/ISO_8583[ISO8583/87] Payment Messages, that is 0200 and 0201, and passed over to NPCI Backbone. The PPI Wallet Licensees connect to NPCI IMPS Switching Backbone directly, via ISO8583/87 protocol.  
  
 Though ISO8583/87 is dated protocol, but it still powers a robust Financial Transaction Switching Network of ATM and thus NPCI adopted this specification for NPCI infrastructure.   
 
@@ -11,6 +11,13 @@ Though ISO8583/87 is dated protocol, but it still powers a robust Financial Tran
 == Resources
 
 === Open Source
+https://github.com/jpos/jPOS[jPOS is the most popular ISO8583 Open Source Project]
+
+https://github.com/dhiru1007/atm[Java ISO8583 ATM interface levarging jPOS]
+ 
+https://github.com/innomon/iso8583[A minimalist ISO8583 Java Parser]
+
+https://github.com/innomon/upay[Java Wallet for NPCI PPI]
 
 === Regulatory
 .RBI
@@ -22,3 +29,6 @@ https://rbi.org.in/SCRIPTs/PublicationsView.aspx?id=12043[Certificates of Author
 http://www.npci.org.in/documents/UPI_Product_Doc_Internet.pdf[UPI Specification v1.0]
 
 http://www.npci.org.in/imps.aspx[IMPS specification]
+
+.ISO
+https://en.wikipedia.org/wiki/ISO_8583[ISO8583/87]
