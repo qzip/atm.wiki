@@ -1,0 +1,28 @@
+== Milestone 0: Hints to implementors
+
+
+=== Resources
+.Java DB (Apache Derby) Topics
+https://db.apache.org/derby/manuals/#latest[Manuals]
+
+https://db.apache.org/derby/docs/10.12/devguide/index.html[Java DB (Apache Derby) 10.2 Developer's Guide]
+
+https://db.apache.org/derby/docs/10.12/ref/rrefcreateprocedurestatement.html[Java DB CREATE PROCEDURE]
+
+https://db.apache.org/derby/docs/10.12/devguide/cdevspecial27163.html[Java DB Trigger Actions]
+
+https://db.apache.org/derby/docs/10.12/devguide/cdevdeploy30736.html[Storing Business Logic in Java DB]
+
+https://db.apache.org/derby/docs/10.12/tuning/index.html[Performance Tuning]
+
+https://db.apache.org/derby/docs/10.12/adminguide/cadminov65220.html[Network Server]
+
+https://db.apache.org/derby/docs/10.12/adminguide/cadminov11108.html[Multiuser envirnonment]
+
+https://db.apache.org/derby/docs/10.12/adminguide/cadminov28261.html[Row Level Locking]
+
+https://db.apache.org/derby/docs/10.12/adminguide/cadminov65220.html[Multi threading across multiple connections]
+
+https://db.apache.org/derby/docs/10.12/adminguide/cadminjmxoverview.html[Levraging JMX]
+
+https://db.apache.org/derby/docs/10.12/security/index.html[Security Guide]
